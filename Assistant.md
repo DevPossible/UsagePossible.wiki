@@ -102,9 +102,16 @@ this computer (`http://127.0.0.1:<port>/oauth/callback`) for the 15 minutes the 
 
 ## Proposals
 
-Open **Proposals** (admins only). Each proposal lists its actions in order. **Approve** applies all of
-them together, or none if one fails; tick any API hosts it asks for first. **Reject** changes nothing.
-Who decided, and when, is kept with the proposal and in the audit log.
+A proposal made in a chat stays pinned above the message box until it is decided, even after you send
+more messages or reload. Approve or reject it there, or choose **Details** to open **Proposals**.
+
+Open **Proposals** (admins only). The **Waiting** tab lists what the agent proposed, each with its
+actions in order. **Approve** applies all of them together, or none if one fails; tick any API hosts
+it asks for first. **Reject** changes nothing.
+
+Once approved, rejected or failed, a proposal moves to the **History** tab, with who decided and
+when; open one to see its actions. History keeps the last six months: older proposals are deleted.
+The audit log keeps its own record of each decision.
 
 ## Reviews
 

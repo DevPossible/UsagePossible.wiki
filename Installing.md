@@ -172,6 +172,7 @@ folder (`%APPDATA%\usagepossible` on Windows, `~/.config/usagepossible` on Linux
 
 - **Container:** pull the new image, remove the old container and run the new one with the same
   volume. With compose: `docker compose pull`, then `docker compose up -d`.
-- **Desktop:** the title bar shows **Update to x.y.z** when a release is out. On Windows and on the
-  Debian and Fedora packages, the app downloads it, checks its signature and installs it; the system
-  asks for your password.
+- **Desktop:** the title bar shows **Update to x.y.z** when a release is out. The app checks shortly
+  after it starts and every six hours; opening **About** checks again at once, and so does **F2**. On
+  Windows and on the Debian and Fedora packages, the app downloads it, checks its signature and
+  installs it; the system asks for your password.
