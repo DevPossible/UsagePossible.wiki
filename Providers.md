@@ -8,8 +8,9 @@ provider is an [account](Accounts).
 
 Select **Add provider**, choose its kind and give it a name. An **OpenAI-compatible**,
 **Anthropic-compatible** or **Ollama** endpoint also takes its address, such as
-`https://llm.example.com/v1`. Add as many endpoints as you have. A provider can be removed once it has
-no accounts.
+`https://llm.example.com/v1`. Add as many endpoints as you have. Any other kind is added once: it
+leaves the list when it is set up, and each login or key at it is another account on it. A provider
+can be removed once it has no accounts.
 
 On each provider's row, **Add account** opens the Accounts page with that provider already chosen.
 **Edit** changes its name, an endpoint's address or a CLI's program. When an endpoint moves to another

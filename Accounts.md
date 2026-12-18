@@ -60,7 +60,9 @@ the audit log or in anything given to an agent. To change it, open the account's
 - **Do not collect** leaves an account out of collection and its alerts. It stays listed and in reports,
   and can still run the agent. **Collect** takes it back in.
 - **Use for agent** opens [the agent's setup](Assistant) with the account chosen. It is offered for
-  accounts whose models the agent can call.
+  accounts whose models the agent can call. The account that serves the agent shows the agent icon
+  in blue instead, and it does nothing when clicked. To move the agent to another account, use **Use for agent** on
+  that account and save its model; its icon then turns blue.
 - **Collect now** collects a scheduled account straight away without moving its schedule. A paused
   account is not collected.
 - **Remove** always deletes the saved key and ends the account's plan on that day. Then choose:
