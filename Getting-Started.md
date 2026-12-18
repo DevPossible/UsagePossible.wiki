@@ -23,8 +23,8 @@ The navigation on the left has four groups:
 - **Monitor**: what was collected and what needs a look: the **Dashboard**, **Alerts**, **Spend**,
   **Metrics** and **Reports**.
 - **Rules**: what usage and spend are measured against: **Budgets** and **Policies**.
-- **Agent**: changes the agent proposes for you to approve (**Proposals**) and what it knows about
-  each provider (**Research**).
+- **Agent**: changes the agent proposes for you to approve (**Proposals**), what it knows about
+  each provider (**Research**), and your chats with it (**Chats**).
 - **Setup**: **Providers**, **Accounts**, **Channels**, **Users** (server only), **Settings** and
   the **Audit log** of who changed what.
 

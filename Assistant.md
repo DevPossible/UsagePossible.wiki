@@ -55,8 +55,15 @@ Select **Agent** at the bottom right of any page. The agent knows which page you
 words, for example *What did we spend this month?* or *Which account is nearest its limit?*. Every
 figure it gives comes from a tool you can expand under its answer.
 
+In a wide window the panel sits beside the page, which narrows to make room; in a narrow one it lies
+over the page. Drag its left edge to change its width. The conversation scrolls to each new entry,
+unless you have scrolled up to read an earlier one.
+
 - **Stop** ends the turn at once; whatever it had drafted is dropped.
-- **New** starts a new chat; **Earlier chats** reopens one of yours. Each person sees only their own.
+- **New** starts a new chat; **Earlier chats** reopens one of your 8 most recent. Each person sees
+  only their own. The **Chats** page lists all of them: **Resume** opens one in the panel, and
+  **Delete** removes one after you confirm. A chat the agent is still working in cannot be deleted
+  until you stop it.
 - **Give a key** (admins) hands the agent a key without putting it in the chat. A key pasted into a
   message is taken out and stored the same way before the model sees the message.
 
@@ -126,11 +133,12 @@ read (its API with an account's key, or its CLI), builds the connector, asks you
 tests it against the live provider and proposes it on **Proposals**. Nothing changes until you approve.
 **Research only** stops after the research. Both need the agent set up first.
 
-**Existing Research** shows a card per provider with what is known about it: how usage can be read,
-whether its terms allow a third-party sign-in, its CLI, and the sources. **Built in** research ships
-with the app and is updated by new releases; **Added** research was saved here by the agent. Earlier
-findings stay as history. Admins can ask the agent to refresh a card, and delete Added research after
-confirming; Built in research cannot be deleted.
+**Existing Research** shows a short card per provider: whether its terms allow a third-party
+sign-in, when it was researched, and the start of the summary. **Built in** research ships with the
+app and is updated by new releases; **Added** research was saved here by the agent. Open a provider
+for its full research: how usage can be read, its terms, its CLI, the sources and earlier findings.
+There admins can ask the agent to refresh it, and delete Added research after confirming; Built in
+research cannot be deleted.
 
 ## Fetching web pages
 
