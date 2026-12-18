@@ -4,7 +4,7 @@
 
 - [Installing](Installing)
 - [Getting Started](Getting-Started)
-- [The Home page](Home#the-home-page)
+- [The Dashboard](Home#the-dashboard)
 
 **Configure and license**
 

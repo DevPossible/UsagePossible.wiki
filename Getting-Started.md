@@ -18,10 +18,17 @@ yours as the user signed in to the computer. The welcome page opens; select **St
 
 ## Finding your way around
 
-The navigation on the left lists **Home**, **Spend**, **Metrics**, **Alerts**, **Reports**,
-**Policies** and **Research**, then **Admin** with **Providers**, **Accounts**, **Proposals**,
-**Budgets**, **Channels**, **Users**, **Settings** and the **Audit log**. Viewers have no **Admin**
-group: they find **Accounts** after **Metrics** and **Budgets** after **Policies**. Pages whose feature has not arrived yet say so. The foot of the navigation shows the
+The navigation on the left has four groups:
+
+- **Monitor**: what was collected and what needs a look: the **Dashboard**, **Alerts**, **Spend**,
+  **Metrics** and **Reports**.
+- **Rules**: what usage and spend are measured against: **Budgets** and **Policies**.
+- **Agent**: changes the agent proposes for you to approve (**Proposals**) and what it knows about
+  each provider (**Research**).
+- **Setup**: **Providers**, **Accounts**, **Channels**, **Users** (server only), **Settings** and
+  the **Audit log** of who changed what.
+
+Viewers see the same groups with only the pages they can use. The foot of the navigation shows the
 version and when it was built.
 
 The title bar has the **?** button, which opens this guide, and **About**, with the version, the

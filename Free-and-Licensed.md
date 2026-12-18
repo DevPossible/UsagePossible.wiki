@@ -10,7 +10,7 @@ a team needs.
 | [Users](Users-and-Sign-in) (server) | Any number, all admins | Admins and viewers |
 | [Budgets](Budgets) | Not included | Included |
 | [Alerts](Alerts) and every [notification channel](Notifications) | Included | Included |
-| Home, [Spend](Spend), Metrics, [Policies](Policies), [Provider health](Provider-Health) | Included | Included |
+| The Dashboard, [Spend](Spend), Metrics, [Policies](Policies), [Provider health](Provider-Health) | Included | Included |
 | [Reports](Reports) and scheduled reports | Included | Included |
 | The [assistant](Assistant) and MCP | Included | Included |
 

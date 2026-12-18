@@ -5,7 +5,7 @@ in to the computer, and you can do everything.
 
 ## Roles
 
-- **Viewer**: sees and exports everything on Home, Spend, Metrics, Accounts, Alerts, Reports,
+- **Viewer**: sees and exports everything on the Dashboard, Spend, Metrics, Accounts, Alerts, Reports,
   Policies and Research, and asks the agent about it.
 - **Admin**: also manages accounts, credentials, policies, budgets, channels, users, settings and
   MCP tokens, and reads the audit log.

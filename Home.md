@@ -20,9 +20,9 @@ Connect only accounts you own or are authorized to manage.
 1. [Install UsagePossible](Installing) in a container or as a desktop app.
 2. Follow [Getting Started](Getting-Started) for the first run.
 
-## The Home page
+## The Dashboard
 
-The app opens on **Home**, which answers "does anything need a look?" on one page. Admins and
+The app opens on the **Dashboard**, which answers "does anything need a look?" on one page. Admins and
 viewers see the same figures.
 
 - **Needs attention** (admins only) comes first: accounts whose collection is failing, credentials a
@@ -43,7 +43,7 @@ and the regain rate ("40 of 1000 credits available"). Paused accounts entered by
 Balances show by default. Turn them off for everyone under **Settings › General**, or for one
 account under its **Setup** page.
 
-Home updates by itself when a collection finishes, an alert is raised or resolved, or a provider's
+The Dashboard updates by itself when a collection finishes, an alert is raised or resolved, or a provider's
 health changes. With no accounts yet, an admin is offered to **Onboard with the agent**, which opens
 the [agent panel](Assistant#onboarding-an-account) and asks it to help add the first account, or to
 add one by hand.

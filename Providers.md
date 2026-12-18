@@ -75,7 +75,7 @@ adding the endpoint or later with **Balance** on its row:
 **Balance** on a row that already reads one opens with its address and field under **Advanced**,
 ready to change; **Stop reading it** turns it off.
 
-The balance is then collected for the accounts there that hold a key, shown on [Home](Home) and
+The balance is then collected for the accounts there that hold a key, shown on the [Dashboard](Home#the-dashboard) and
 kept with the account's metrics.
 
 Spiral is also a built-in provider: its balance is read without any setup.

@@ -66,7 +66,7 @@ provider tools.
 ## Onboarding an account
 
 Ask the agent to add an account, for example *Add our Cursor team plan*, or select **Onboard with the
-agent** on the Accounts page (or on an empty Home page), which opens the panel and asks for you. It:
+agent** on the Accounts page (or on an empty Dashboard), which opens the panel and asks for you. It:
 
 1. Researches the provider (its own pages, if web fetching is on) and shows what it knows and what is
    still needed.
@@ -117,9 +117,20 @@ reviews that are due.
 
 ## Research
 
-**Research** lists what is known about each provider: how usage can be read, whether its terms allow a
-third-party sign-in, its CLI, and the sources. Some entries ship with the app; earlier findings stay as
-history. Admins can ask the agent to refresh an entry.
+The **Research** page has two tabs.
+
+**New Connector** (admins) is where the agent builds collection for a provider UsagePossible has no
+built-in connector for. Enter the provider's name or website and choose **Build a connector with the
+agent**. The agent researches the provider, works out how its usage, limits, spend or balance can be
+read (its API with an account's key, or its CLI), builds the connector, asks you for anything it needs,
+tests it against the live provider and proposes it on **Proposals**. Nothing changes until you approve.
+**Research only** stops after the research. Both need the agent set up first.
+
+**Existing Research** shows a card per provider with what is known about it: how usage can be read,
+whether its terms allow a third-party sign-in, its CLI, and the sources. **Built in** research ships
+with the app and is updated by new releases; **Added** research was saved here by the agent. Earlier
+findings stay as history. Admins can ask the agent to refresh a card, and delete Added research after
+confirming; Built in research cannot be deleted.
 
 ## Fetching web pages
 
