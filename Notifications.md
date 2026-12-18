@@ -1,7 +1,7 @@
 # Notifications
 
 UsagePossible sends alerts, reports and provider health changes on **channels**. An admin sets them
-up under **Admin › Channels**; viewers do not see the page.
+up under **Setup › Channels**; viewers do not see the page.
 
 ## Adding a channel
 

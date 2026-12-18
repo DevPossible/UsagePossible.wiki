@@ -34,7 +34,7 @@ with a single sign-in keeps it: that account becomes the first admin.
 
 ## Adding people
 
-**Admin › Users** adds a user with a user name (letters, digits and `- . _ @ +`), a password and a
+**Setup › Users** adds a user with a user name (letters, digits and `- . _ @ +`), a password and a
 role, changes a role in place, resets a password, and removes users. There is always at least one
 admin: the last one can be neither made a viewer nor removed. Changing someone's role, resetting
 their password or removing them signs them out at once.
@@ -56,7 +56,7 @@ Select your name at the top of the window to:
 
 ## Forgotten passwords
 
-**Another admin resets it.** On **Admin › Users**, **Reset password** on the user's row (not on your
+**Another admin resets it.** On **Setup › Users**, **Reset password** on the user's row (not on your
 own) gives them a temporary password, shown once: pass it on. It signs them out everywhere and lifts
 a lockout. When they sign in with it, the sign-in page asks for a new password of their own before
 anything else; the temporary password opens nothing by itself. The reset is in the audit log, never
@@ -84,6 +84,6 @@ as done by `host`. Anyone who can run it can already read the data folder, so it
 
 ## The audit log
 
-**Admin › Audit log** lists who did what, newest first: sign-ins and failed sign-ins, lockouts,
+**Setup › Audit log** lists who did what, newest first: sign-ins and failed sign-ins, lockouts,
 users, roles, password resets, two-step sign-in, MCP tokens, backups, restores and settings. Type in the filter to search who, what and
 the detail. It never holds a password, key or token.

@@ -1,7 +1,7 @@
 # Accounts
 
 An account is one sign-in or API key you want to track at a [provider](Providers): an OpenRouter key, a
-Claude Max plan, a Cursor seat. A provider can have any number of accounts. Open **Admin › Accounts** to
+Claude Max plan, a Cursor seat. A provider can have any number of accounts. Open **Setup › Accounts** to
 see them all (viewers find **Accounts** after **Metrics**). Everyone sees the same list; only admins add, change or remove accounts, and only admins see
 why a collection failed. Select an account's name to see its [spend and usage](Spend); an admin opens its
 setup with **Setup**, and the setup page links back to its spend.

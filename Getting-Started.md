@@ -8,7 +8,7 @@
 3. Enter the setup token, then choose the user name and password of the first admin.
 4. The welcome page opens. Select **Start**.
 
-Add the other people who use it, as admins or viewers, in **Admin › Users**. See
+Add the other people who use it, as admins or viewers, in **Setup › Users**. See
 [Users and Sign-in](Users-and-Sign-in).
 
 ## First run on the desktop

@@ -1,7 +1,7 @@
 # Providers
 
 A provider is an AI service you use: Claude, ChatGPT, OpenRouter, a server of your own. Admins set
-providers up on **Admin › Providers**; nothing is set up on its own. A login or an API key at a
+providers up on **Setup › Providers**; nothing is set up on its own. A login or an API key at a
 provider is an [account](Accounts).
 
 ## Add a provider
@@ -15,6 +15,13 @@ can be removed once it has no accounts.
 On each provider's row, **Add account** opens the Accounts page with that provider already chosen.
 **Edit** changes its name, an endpoint's address or a CLI's program. When an endpoint moves to another
 host, its accounts' keys are sent there from then on; while its balance is read, stop reading it first.
+
+A provider read by a mapping or a CLI tool, such as one the [agent](Assistant) built, also has
+**Download its mapping and CLI instructions**. It gives a Markdown file with the hosts the provider's
+keys may be sent to, each mapping in words and as its JSON (with any script as JavaScript) and the
+accounts that use it, and each CLI tool's install recipe. The desktop saves it in your Downloads
+folder. It never holds a key. Providers read by a connector built into UsagePossible have nothing to
+download.
 
 Some providers report no usage (the endpoints, DeepSeek, Mistral, Gemini). Their accounts are entered by
 hand, and can still run the [agent](Assistant).

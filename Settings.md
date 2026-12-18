@@ -1,6 +1,6 @@
 # Settings
 
-Open **Admin › Settings** (admins only). It has four tabs.
+Open **Setup › Settings** (admins only). It has four tabs.
 
 ## General
 
@@ -11,7 +11,7 @@ Open **Admin › Settings** (admins only). It has four tabs.
 - **Flag a policy for review after (days)**.
 
 Where each provider's health is read from is set on the Channels page, under
-**Admin › Channels › Provider health** (see [Provider Health](Provider-Health#setting-the-health-source)).
+**Setup › Channels › Provider health** (see [Provider Health](Provider-Health#setting-the-health-source)).
 
 Saving is recorded in the [audit log](Users-and-Sign-in#the-audit-log).
 

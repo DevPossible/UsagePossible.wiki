@@ -37,7 +37,7 @@ also writes its log to standard error, which `docker logs` shows.
 
 ## I forgot my password
 
-Another admin resets it on **Admin › Users**. If you are the only admin, stop the server and run
+Another admin resets it on **Setup › Users**. If you are the only admin, stop the server and run
 `usagepossible reset-password <user name>` on the host (with the container,
 `docker compose run --rm usagepossible reset-password <user name>`); see
 [Users and Sign-in](Users-and-Sign-in#forgotten-passwords). It says "Another UsagePossible instance

@@ -38,7 +38,7 @@ recovery is sent too, and is resolved at once.
 
 ## Setting the health source
 
-Under **Admin › Channels › Provider health**, select **Set source** beside a provider and enter the
+Under **Setup › Channels › Provider health**, select **Set source** beside a provider and enter the
 address of its status page, which must start with `https://`. It is read at once: if it cannot be
 read, nothing is saved and the page says why. Save an empty address to take health from collections
 again. **Check now** checks every provider at once.

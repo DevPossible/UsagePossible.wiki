@@ -138,6 +138,8 @@ built-in connector for. Enter the provider's name or website and choose **Build 
 agent**. The agent researches the provider, works out how its usage, limits, spend or balance can be
 read (its API with an account's key, or its CLI), builds the connector, asks you for anything it needs,
 tests it against the live provider and proposes it on **Proposals**. Nothing changes until you approve.
+Once approved, its mapping or CLI instructions can be downloaded as a Markdown file from its row on
+[Providers](Providers).
 **Research only** stops after the research. Both need the agent set up first.
 
 **Existing Research** shows a short card per provider: whether its terms allow a third-party

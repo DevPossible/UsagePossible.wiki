@@ -35,7 +35,7 @@ A license key unlocks the full product.
   always includes new versions while it lasts.
 - **Enterprise**: licenses for organizations, per seat.
 
-Enter the key under **Admin › Settings › License**. It is checked with the license server when you
+Enter the key under **Setup › Settings › License**. It is checked with the license server when you
 activate it and once a day after that; without the internet, it keeps working for 30 days.
 
 To move a license to another computer, select **Remove license from this computer** first, or

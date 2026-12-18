@@ -50,7 +50,7 @@ so the same file can be imported again safely.
 ## Raw responses
 
 Each provider answer is kept for 90 days so that the figures can be worked out again. An admin
-changes how long under **Admin › Settings › General › Keep raw provider responses (days)** (see
+changes how long under **Setup › Settings › General › Keep raw provider responses (days)** (see
 [Settings](Settings#general)). Admins can **Reprocess** an account to rebuild its figures from the kept
 answers after its mapping changes.
 
