@@ -51,23 +51,35 @@ the audit log or in anything given to an agent. To change it, open the account's
 
 ## Included API credits
 
-Claude Max, Ultra and Team plans include monthly API credits in a Claude Console organization you
-link on claude.ai, for your own apps and agents. On a Claude (Pro/Max) account's **Setup**,
+Some subscriptions include monthly API credits in a linked organization, for your own apps and
+agents: Claude Max, Ultra and Team in a Claude Console organization, and ChatGPT Pro and Business in
+an OpenAI Platform organization. On a Claude (Pro/Max) or ChatGPT (Plus/Pro) account's **Setup**,
 **Included API credits** tracks them on the same account, because they end when the plan does.
 
-1. In the Claude Console, convert the linked organization to a team: **Settings › Organization ›
-   Convert to team**. It's free. An individual organization can't show its costs to any key, so this
-   step is required.
-2. Create an **Admin API key**, or an **API key scoped to the organization** (not to one workspace),
-   as an admin of that organization.
-3. On the account's Setup, enter the key and the monthly credit (suggested from the plan: $200 for
-   Ultra, $100 for Max; Team pools $20 or $100 a seat, up to $500). Optionally enter your purchased
-   credit balance as shown on the Console's Billing page today.
+The key must be able to read the organization's costs:
+
+- **Claude:** in the Claude Console, convert the linked organization to a team: **Settings ›
+  Organization › Convert to team**. It's free, and required: an individual organization can't show
+  its costs to any key. Then create an **Admin API key**, or an **API key scoped to the organization**
+  (not to one workspace), as an admin of that organization.
+- **ChatGPT:** in the OpenAI Platform, select the organization the plan is linked to and create an
+  **Admin key** under **Settings › Organization › Admin keys**, as an owner. It starts with
+  `sk-admin-`. A project key (`sk-proj-`) can't read the organization's costs.
+
+Then, on the account's Setup:
+
+1. Enter the key and the monthly credit. It is suggested from the plan's name: Claude $200 for Ultra
+   and $100 for Max; ChatGPT $500, $200 or $100 for a plan named with that amount. Team and Business
+   credits are pooled at $20 or $100 a seat, up to $500.
+2. If this cycle's grant is different, as a prorated first grant is, enter it as **This cycle's
+   credit**. Compare it with the provider's Billing page (Claude: Promotional credits; OpenAI: Credit
+   grants). The monthly credit applies again from the next renewal.
+3. Optionally enter your purchased credit balance as the Billing page shows it today.
 4. Select **Test**. It reads the organization's cost since the plan renewed and says what is left, for
    example `The key works. $10.09 used since Dec 6; about $189.91 of $200.00 left until Jan 6.` Then
    select **Save**.
 
-Anthropic publishes neither the promotional nor the purchased balance, so both are estimates worked
+Neither provider publishes the promotional or the purchased balance to a key, so both are estimates worked
 out from the organization's daily cost:
 
 | Metric | What it is |
