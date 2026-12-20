@@ -49,6 +49,44 @@ the account's setup shows only its last four characters (`•••••••�
 the audit log or in anything given to an agent. To change it, open the account's **Setup** and use
 **Replace credential**; the new key is checked first, and the old one is kept if the new one is refused.
 
+## Included API credits
+
+Claude Max, Ultra and Team plans include monthly API credits in a Claude Console organization you
+link on claude.ai, for your own apps and agents. On a Claude (Pro/Max) account's **Setup**,
+**Included API credits** tracks them on the same account, because they end when the plan does.
+
+1. In the Claude Console, convert the linked organization to a team: **Settings › Organization ›
+   Convert to team**. It's free. An individual organization can't show its costs to any key, so this
+   step is required.
+2. Create an **Admin API key**, or an **API key scoped to the organization** (not to one workspace),
+   as an admin of that organization.
+3. On the account's Setup, enter the key and the monthly credit (suggested from the plan: $200 for
+   Ultra, $100 for Max; Team pools $20 or $100 a seat, up to $500). Optionally enter your purchased
+   credit balance as shown on the Console's Billing page today.
+4. Select **Test**. It reads the organization's cost since the plan renewed and says what is left, for
+   example `The key works. $10.09 used since Dec 6; about $189.91 of $200.00 left until Jan 6.` Then
+   select **Save**.
+
+Anthropic publishes neither the promotional nor the purchased balance, so both are estimates worked
+out from the organization's daily cost:
+
+| Metric | What it is |
+| --- | --- |
+| `api_credits.used_percent` | How much of the monthly credit is used. It shows on the account's card like a limit window, resets when the plan renews, and can raise a nearing-limit alert. |
+| `api_credits.promotional_remaining` | The monthly credit less the cost since the plan renewed. |
+| `api_credits.cost` | Each day's API cost, whoever paid it. |
+| `api_credits.paid_used` | What each day drew from purchased credits once the monthly credit ran out. |
+| `api_credits.paid_remaining` | When you gave a purchased balance: that balance, plus credits you add under **Prepaid credits** on this account, less what was drawn from it since. Give it again after an auto-reload. |
+
+The cycle runs monthly from the day the plan's current term started, counted by UTC day, so a day
+can fall on the wrong side of the renewal. Costs are read after the account's own collection, at
+most hourly, and include all usage in the organization. The key is kept like any other credential.
+
+None of these is spend. The monthly credit was paid for by the plan fee, and purchased credits count
+as spend when you record them under **Prepaid credits**, so counting their use as well would count
+them twice. Record each purchase, auto-reloads included, to keep both spend and the purchased balance
+right.
+
 ## Edit, pause, collect now and remove
 
 - **Edit** (on the list or the account's setup) renames an account and corrects its latest plan in
