@@ -45,7 +45,7 @@ is using the data folder" while the server is still running: stop it first.
 
 ## Backing up
 
-Use **Settings › Backup** (see [Backup and Restore](Backup-and-Restore)). If you copy the data folder
+Use **Settings › Backup and data** (see [Backup and Restore](Backup-and-Restore)). If you copy the data folder
 yourself instead, stop UsagePossible first and keep `usagepossible.db` with its key (`keyring.key`
 on the desktop, the secret on the server): neither is any use without the other.
 
@@ -55,7 +55,7 @@ on the desktop, the secret on the server): neither is any use without the other.
 Nothing was changed. The message says why: a wrong or missing passphrase, a file that is not a
 UsagePossible backup (or is a SpendRate one), a backup from a newer version (update first), or, for
 the `restore` command, a data folder that already holds a database (restore into an empty one, or
-use **Settings › Backup** instead).
+use **Settings › Backup and data** instead).
 
 ## Saved credentials say "needs re-entry"
 

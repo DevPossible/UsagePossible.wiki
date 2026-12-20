@@ -7,7 +7,7 @@ Open **Setup › Settings** (admins only). It has four tabs.
 - **Install currency (ISO code)**: every amount is shown in this currency, converted at the
   European Central Bank's daily rate. Three letters, such as USD, EUR or GBP.
 - **Keep raw provider responses (days)**: used to re-process usage after a fix. Usage itself is
-  kept forever.
+  kept forever. To keep raw responses longer, include them in a backup or a data download.
 - **Flag a policy for review after (days)**.
 
 Where each provider's health is read from is set on the Channels page, under
@@ -15,10 +15,11 @@ Where each provider's health is read from is set on the Channels page, under
 
 Saving is recorded in the [audit log](Users-and-Sign-in#the-audit-log).
 
-## Backup
+## Backup and data
 
-Makes a backup, with or without the key that opens saved credentials, and restores one. See
-[Backup and Restore](Backup-and-Restore).
+Makes a backup, with or without the key that opens saved credentials and the raw provider
+responses, restores one, and downloads the collected data as CSV files. It also shows how many raw
+responses are kept and how much space they take. See [Backup and Restore](Backup-and-Restore).
 
 ## MCP
 

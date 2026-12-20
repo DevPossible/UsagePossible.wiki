@@ -51,8 +51,11 @@ so the same file can be imported again safely.
 
 Each provider answer is kept for 90 days so that the figures can be worked out again. An admin
 changes how long under **Setup › Settings › General › Keep raw provider responses (days)** (see
-[Settings](Settings#general)). Admins can **Reprocess** an account to rebuild its figures from the kept
-answers after its mapping changes.
+[Settings](Settings#general)). Admins can **Re-process raw responses** on an account collected through
+a connector, a mapping or a CLI to rebuild its figures from the kept answers after its mapping or
+connector changes. Each collection re-processed replaces what it stored before, so doing it twice
+changes nothing more. To keep the answers longer than the setting allows, or off this computer,
+include them in a backup or download them (see [Backup and Restore](Backup-and-Restore)).
 
 ## The Metrics page
 

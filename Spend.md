@@ -25,6 +25,10 @@ The total is the sum of every plan fee, proration charge and usage charge in the
 even, to two decimals; the totals per provider and per account are sums of those figures, so they
 always add up to the total.
 
+An account whose provider reports only a balance, such as Spiral, has no usage charges of its own:
+what its balance falls by counts as its usage, on the day the fall was seen. A rise is a top-up and
+counts nothing, and a balance in credits rather than money is not counted.
+
 Prepaid credits that expired unused during the month are listed under the total as value lost. They
 are not added to it.
 

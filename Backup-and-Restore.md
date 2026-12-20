@@ -1,6 +1,7 @@
 # Backup and Restore
 
-**Settings › Backup** makes a backup and restores one. Only admins see it.
+**Settings › Backup and data** makes a backup, restores one, and downloads the collected data. Only
+admins see it.
 
 ## What a backup holds
 
@@ -11,10 +12,14 @@ A backup is a zip file named `usagepossible-backup-<date>-<time>.zip` (UTC) with
 | `usagepossible.db` | The database: accounts, plan terms, usage, policies, budgets, alerts, channels, reports, settings, users and the audit log. Saved credentials stay encrypted in it. |
 | `settings.json` | The window settings, when there are any. |
 | `keyring.key.wrapped` | Only when you include the key: the key, encrypted with your passphrase. |
-| `manifest.json` | The backup's format version, when it was made, whether it holds the key, and the UsagePossible version that made it. |
+| `raw.db` | Only when you include them: the raw provider responses, as received. |
+| `manifest.json` | The backup's format version, when it was made, whether it holds the key and the raw responses, and the UsagePossible version that made it. |
 
-Raw provider responses (`raw.db`) are never in a backup: they are kept only for checking and expire
-anyway.
+Raw provider responses are left out unless you turn on **Include the raw provider responses**. They
+are what each collection received, and UsagePossible deletes them after the days set under
+**Settings › General**; include them to keep them longer, so a later fix can be applied to old
+collections (see [Collection and Metrics](Collection-and-Metrics#raw-responses)). They can make the
+backup much larger: the tab shows how many are kept and how much space they take.
 
 The backup is taken while UsagePossible keeps running and collecting; there is no need to stop it.
 
@@ -39,20 +44,38 @@ another user. To move to another computer, include the key in the backup.
 
 ## Making a backup
 
-1. Open **Settings › Backup**.
+1. Open **Settings › Backup and data**.
 2. To include the key, turn on the switch and enter a passphrase.
-3. Select **Download backup** (server) or **Save backup** (desktop).
+3. To include the raw provider responses, turn on their switch.
+4. Select **Download backup** (server) or **Save backup** (desktop).
 
 The server sends the file to your browser; the link works once, for you, for ten minutes. The
 desktop saves it in your Downloads folder. Each backup is recorded in the audit log, with whether it
-includes the key.
+includes the key and the raw responses.
+
+## Downloading the data
+
+**Download data** (server) or **Save data** (desktop) makes `usagepossible-data-<date>-<time>.zip`
+(UTC), delivered the same way as a backup, with what UsagePossible collected:
+
+| File | What it is |
+| --- | --- |
+| `accounts.csv` | Each account: id, name, provider, collection mode, status and when it was added. |
+| `collections.csv` | Each collection: when, how, whether it worked, the error, the plan seen and its raw response. |
+| `metrics.csv` | Every metric collected, with its time, key, model, value, unit, kind, measure and period. |
+| `raw-responses.jsonl` | When **Include the raw provider responses** is on (the default): one kept response per line, oldest first, with its account, time, status, request and body. |
+
+Columns use the names they are stored under: money in minor units (cents), times in UTC. Key-like
+text, such as an API key a provider echoed, is replaced with `[secret removed]`. The download holds no
+credentials, users or settings, and cannot be restored: make a backup for that. Each download is
+recorded in the audit log.
 
 ## Restoring in the app
 
 Use this to go back to a backup on the same installation, or to move an installation onto one that
 is already set up.
 
-1. Open **Settings › Backup › Restore** and choose the backup file.
+1. Open **Settings › Backup and data › Restore** and choose the backup file.
 2. If the backup includes the key, enter its passphrase.
 3. Select **Check and restore**.
 
@@ -69,7 +92,8 @@ When the checks pass the restore waits for a restart, so nothing is replaced und
 As it starts, UsagePossible swaps the backup in before it opens anything. The files it replaced
 (the database, `raw.db` and, when the backup brings its own, the key) are kept in a
 `before-restore-<date>-<time>` folder in the data folder; delete it once you are happy. Anything
-changed between the restore and the restart is replaced too. **Cancel the restore** on the Backup tab
+changed between the restore and the restart is replaced too. A backup that holds raw responses brings
+them back; one that does not starts with none. **Cancel the restore** on the tab
 drops a restore that is waiting.
 
 A server given its key as a secret keeps that key: a backup's own key is used only to open the
