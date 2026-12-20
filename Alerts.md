@@ -3,8 +3,8 @@
 An alert says something needs a look: a plan limit is nearly used, spend is heading past a budget,
 an account stopped collecting. UsagePossible checks the alert rules every minute and straight after
 each collection, raises an alert when a rule's condition starts to hold, and resolves it when the
-condition clears. Everyone can open **Alerts**; only admins snooze alerts and see or change the
-rules.
+condition clears. Everyone can open **Alerts**; only admins snooze, resolve or hide alerts and see
+or change the rules.
 
 ## What raises an alert
 
@@ -26,10 +26,18 @@ threshold passed is a new alert. When a window resets or a new month starts, the
 
 The list shows the open alerts, newest first, with their severity (Info, Warning or Critical), the
 message, whether it was sent to your [notification channels](Notifications), and its state.
-Turn on **Show resolved** to add the alerts resolved in the last 30 days.
+A provider health alert has a **Status page** link to the provider's status page, when it has one.
+Turn on **Show resolved and hidden** to add hidden alerts and the alerts resolved in the last 30 days.
 
-An admin can **snooze** an open alert for 1, 4 or 24 hours: if its condition returns in that time it
-is not sent again, unless it passes a higher threshold.
+An admin can act on an open alert:
+
+- **Snooze** it for 1, 4 or 24 hours: if its condition returns in that time it is not sent again,
+  unless it passes a higher threshold.
+- **Resolve** it now, for example when you have dealt with it. No resolution message is sent. If its
+  condition still holds at the next check (within a minute), a new alert is raised and sent.
+- **Hide** it: it stays open but leaves the list, Home and the open count, and is not sent again
+  until its condition clears. Then it resolves quietly. Use this for something you know about and
+  can't fix yet.
 
 ## Alert rules
 

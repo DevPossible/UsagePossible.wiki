@@ -20,7 +20,8 @@ could not be read.
 ## The banner
 
 While a provider you use is degraded or in an outage, every page shows a banner with the provider,
-since when and the provider's description, for every user. It goes as soon as the provider recovers.
+since when and the provider's description, for every user, with a **Status page** link when the
+provider has one. It goes as soon as the provider recovers.
 
 You can close it with **×**. That hides this incident in your browser only; it shows again if the
 status changes (degraded to outage, or back) or a new incident starts. Alerts and notifications are
@@ -34,7 +35,8 @@ recovers. It follows the **Provider health** alert rule: turn the rule off to st
 
 A change of status raises a provider health alert, and its message goes to the channels with
 **Provider health changes** on (see [Notifications](Notifications)). An outage is Critical. A
-recovery is sent too, and is resolved at once.
+recovery is sent too, and is resolved at once. When the provider has a status page, the message ends
+with `Status page: <address>`, and the alert links to it on the Alerts page.
 
 ## Setting the health source
 
